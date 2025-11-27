@@ -1,0 +1,70 @@
+/* Container styling */
+:host {
+  display: block;
+  max-width: 600px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+/* Headings */
+h2, h3, h4 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* User list */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  margin-bottom: 6px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+/* Buttons */
+button {
+  padding: 5px 12px;
+  border: none;
+  border-radius: 4px;
+  background-color: #007bff;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Input fields */
+input {
+  padding: 6px 10px;
+  margin: 5px 5px 10px 0;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+/* Add & Login forms */
+button + button {
+  margin-left: 5px;
+}
+
+/* Logged in user box */
+div[ng-reflect-ng-if] {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #e6f7ff;
+  border: 1px solid #91d5ff;
+  border-radius: 6px;
+}
