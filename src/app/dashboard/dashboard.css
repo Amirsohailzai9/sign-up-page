@@ -1,0 +1,29 @@
+.dashboard-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  background-color: #f4f4f4;
+  padding: 20px;
+  border-radius: 8px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-top: 20px;
+}
+
+.count {
+  font-size: 36px;
+  font-weight: bold;
+  color: #007bff;
+}
+
+.loading {
+  color: #555;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}

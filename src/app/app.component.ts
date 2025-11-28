@@ -1,13 +1,14 @@
+// src/app/app.component.ts
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { CommonModule } from '@angular/common';
+import { RouterModule } from '@angular/router';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet],
-  template: `
-    <h1>Sign-Up App</h1>
-    <router-outlet></router-outlet>
-  `
+  imports: [CommonModule, RouterModule], // <-- Add RouterModule here
+  templateUrl: './app.html'
 })
-export class AppComponent {}
+export class AppComponent {
+  title = 'My Angular App';
+}
